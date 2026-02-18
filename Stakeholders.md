@@ -1,7 +1,7 @@
 | Identificador | Nombre Stakeholder | Impacto en el proyecto |
 | ------------- | ------------------ | ---------------------- |
 | SH001 | Clientes | Son los usuarios finales del sistema. Generan ingresos mediante pedidos y afectan la reputación mediante calificaciones. |
-| SH002 | Comercios| Dependen de la plataforma para recibir, aceptar y gestionar pedidos según disponibilidad. |
+| SH002 | Establecimientos | Dependen de la plataforma para recibir, aceptar y gestionar pedidos según disponibilidad. |
 | SH003 | Repartidores | Ejecutan la logística de entrega y actualizan el estado del pedido. Su disponibilidad impacta el flujo operativo. |
 | SH004 | Administrador de QuickGo| Supervisa la operación general, gestiona usuarios, comercios y métricas del sistema. |
 | SH005 | Plataforma de pagos | Gestiona transacciones electrónicas garantizando seguridad y cumplimiento financiero. |
