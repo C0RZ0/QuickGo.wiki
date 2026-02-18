@@ -1,16 +1,16 @@
 | Identificador | Nombre | Descripción |
 | ------------- | ------ | ----------- |
-| [HU001](HU001) | Registrarse | Como usuario quiero poder registrarme usando mi correo electrónico o número de teléfono |
-| [HU002](HU002) | Iniciar sesión | Como usuario quiero poder ingresar a mi cuenta desde cualquier dispositivo |
+| [HU001](HU001) | Registrarse | Como usuario quiero poder registrarme usando mi correo electrónico o número de teléfono para usar la plataforma |
+| [HU002](HU002) | Iniciar sesión | Como usuario quiero poder ingresar a mi cuenta desde cualquier dispositivo para realizar pedidos desde cualquier parte|
 | [HU003](HU003) | Definir horarios de atención | Como comercio quiero poder establecer el horario de atención para que los pedidos solo se realicen sobre esa ventana de tiempo |
-| [HU004](HU004) | Buscar establecimiento | Como usuario quiero poder buscar establecimientos por nombre o categoría |
-| [HU005](HU005) | Consultar productos | Como usuario quiero poder consultar los productos que deseo comprar |
-| [HU006](HU006) | Agregar al carrito | Como usuario quiero poder agregar mis productos seleccionados al carrito |
-| [HU007](HU007) | Eliminar productos del carrito | Como usuario quiero poder eliminar mis productos seleccionados del carrito |
+| [HU004](HU004) | Buscar establecimiento | Como usuario quiero poder buscar establecimientos por nombre o categoría para encontrarlo rápidamente |
+| [HU005](HU005) | Consultar productos | Como usuario quiero poder consultar los productos que deseo para decidir que comprar |
+| [HU006](HU006) | Agregar al carrito | Como usuario quiero poder agregar mis productos seleccionados al carrito para incluirlo en mi pedido |
+| [HU007](HU007) | Eliminar productos del carrito | Como usuario quiero poder eliminar mis productos seleccionados del carrito para modificar mi pedido antes de confirmarlo |
 | [HU008](HU008) | Confirmar compra | Como usuario quiero poder confirmar la compra de mis productos para rectificar que todo este correcto |
-| [HU009](HU009) | Seleccionar método de pago | Como usuario quiero poder seleccionar el método de pago ya sea en linea o contra entrega |
+| [HU009](HU009) | Seleccionar método de pago | Como usuario quiero poder seleccionar el método de pago ya sea en línea o contra entrega para elegir la opción que más se acomode a mis preferencias |
 | [HU010](HU010) | Procesar pago electrónico | Como sistema quiero poder procesar los pagos electrónicos de forma segura para garantizar transacciones confiables |
-| [HU011](HU011) | Recibir pedido | Como comercio quiero recibir la notificación de un nuevo pedido para gestionar |
+| [HU011](HU011) | Recibir pedido | Como comercio quiero recibir la notificación de un nuevo pedido para gestionarlo |
 | [HU012](HU012) | Aceptar pedido | Como comercio quiero aceptar los pedidos de los clientes según disponibilidad para su realización |
 | [HU013](HU013) | Rechazar pedido | Como comercio quiero rechazar los pedidos de los clientes cuando no tenga disponibilidad para evitar incumplimientos |
 | [HU014](HU014) | Aginar repartidor | Como sistema quiero asignar un repartidor a un pedido confirmado para realizar la entrega |
